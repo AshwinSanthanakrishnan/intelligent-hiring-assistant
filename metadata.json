@@ -1,0 +1,5 @@
+{
+  "name": "Intelligent Hiring Assistant",
+  "description": "An AI-powered tool that analyzes candidate CVs against job descriptions to extract skills, rank candidates, summarize profiles, and generate hiring reports using the Gemini API.",
+  "requestFramePermissions": []
+}
